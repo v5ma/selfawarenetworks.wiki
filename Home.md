@@ -12,7 +12,7 @@ Start.Title Self Aware Networks IO
 
 Start.Presentation SAO Slide Deck Key Backup
 
-Start.Intro.Fractal Introduction: Neo Mind Cycle: In the ever present beginning of spacetime.
+[Start.Intro.Fractal](https://github.com/v5ma/selfawarenetworks/wiki/Start.Intro.Fractal) Introduction: Neo Mind Cycle: In the ever present beginning of spacetime.
 
 Start.Intro.BCI The Ultimate Brain Computer Interface
 
