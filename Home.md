@@ -70,28 +70,22 @@ NAPOT.Imaging Medical Imaging, Neural Stimulation, Closed Loop Therapy, Brain Ma
 
 Interface.Imaging Imaging technologies and stimulation over view
 
-Interfacing.Generality Self Similarity of brain areas How can we interface with the brain: David Eagleman
-
-Interface.Thalamus Broccoli Properties example
-
-
-
-
-Projects: Child Mind Institute
-
 
 
 27x/ My experience with the Brainduino Device. July 2018-2019
 
-28x/ Neuropype Tim Mullen
+Interface.Neuropype Tim Mullen
 
-30x/ MEG
+Interface.MEG
 
-31x/ FNIRS 1 Jonathan Toomim
+Interface.Optical Imaging Kyle
 
-32x/ FNIRS 2 John David Chibuk
 
-33x/ FNIRS 3 OpenWater Mary Lou Jepsen
+Interface.FNIRS1 Jonathan Toomim
+
+Interface.FNIRS2 John David Chibuk
+
+Interface.FNIRS3 OpenWater Mary Lou Jepsen
 
 34x/ HD-Dot
 
@@ -120,6 +114,14 @@ Projects: Child Mind Institute
 48x/ TMS Transcranial Magnetic Stimulation
 
 https://www.brainstimjrnl.com/article/S1935-861X(21)00825-1/fulltext?fbclid=IwAR0nb8cIZ7X0EXLhGeHrDoH91j4dUu09XIl7inXY6jXOk3xv8vuldhjloIs#%20
+
+Projects: Child Mind Institute
+
+# Interfacing
+
+Interfacing.Generality Self Similarity of brain areas How can we interface with the brain: David Eagleman
+
+Interface.Thalamus Broccoli Properties example
 
 # Neo Mind Cycle & Neuro Salon events.
 
@@ -449,12 +451,13 @@ virtual - meaning it can move locations but it consists of phase cycle assemblie
 
 58. a0329z from action potential to a new theory of gravity
 
-Gravity - Quantum Gravity - Strong Nuclear
+# Gravity - Quantum Gravity - Strong Nuclear
 
 61. quantum gravity equation
-        • bifurcation theory expansion (also inhibitory interneuron networks)
 
-63.    * the phase field distortion of mass, density, and velocity
+bifurcation theory expansion (also inhibitory interneuron networks)
+
+63. the phase field distortion of mass, density, and velocity
        
  • bosons & fermions: * fermionic condensates * bose-einstein condensates * light, heat, 
 velocity, space, time
@@ -463,27 +466,25 @@ velocity, space, time
 
 80. Coincidence patterns as bits
 
- 38. Coincidence as Bits transmitted as Bifurcating bifurcation Phase Changes
+38. Coincidence as Bits transmitted as Bifurcating bifurcation Phase Changes
 
-72.        * Integrated Information: Phi
+72. Integrated Information: Phi
 
-Death Star Robots: Artificial Neurology Research Center: Conscious Sentient Computers with 
+# Cycle 3: Artificial Neurology
 
-Artificial Souls
+From Death Star Robots to an Artificial Neurology Research Center: Conscious Sentient Computers with artificial Souls
 
 Reproducing Conscious Experience in a Computer.
 
-Cycle 3: Artificial Neurology
-
 204. Cycle 3: Thresholds of Artificial Neurology & Six Axis Oscillatory Scale Invariant Graph Organization
 
-2. Artificial Neurology: Conscious Sentient Computers with Artificial Souls
+Artificial Neurology: Conscious Sentient Computers with Artificial Souls
 
- 1. Phenomenally Conscious & Self-Aware Machines
+1. Phenomenally Conscious & Self-Aware Machines
 
-213.    The human mind is also a signal processor.
+213. The human mind is also a signal processor.
 
-215. Because a neural network is a signal processor.
+215. Any neural network is a signal processor.
 
 104. neural networks as a signal process,
 
@@ -566,15 +567,18 @@ Virtual Reality field of view
 
 202. John Carmack
 
-230. Photogrammetry, Videogrammetry
+Photogrammetry, Videogrammetry
 
-10. Lightfield
+Lightfield
 
-206. Perceptron: Real Neurons & Glial Cell Networks vs The Perceptron & Deep Learning Neural Networks.
+Perceptron: Real Neurons & Glial Cell Networks vs The Perceptron & Deep Learning Neural Networks.
 
-246. 13 Artificial Emotion and Artificial Neurology
+Artificial Emotion and Artificial Neurology
 
-247. 246 14 Artificial Cognitive Developmental Stages, Illya Prigogine, Dissipative Systems
+Artificial Cognitive Developmental Stages, Illya Prigogine, Dissipative Systems
+
+# Choice & Medical Justice System
+Medicine & Justice
 
 "Natural Selection of the Cosmos (not my topic, so do I want it to be in the intro no. if not then where?
 
@@ -609,10 +613,9 @@ Ameca + Learning, Programming & Choice Making & Medicine & Justice
 249. Uploading
 
 137. Maps of Reality: Thresholds of the Mind, Chaos, Reorganization, Philosophy of the Brain, Mind & Self, Spiral Dynamics
+
 Rashamon Effect: two people see different versions of same evidence
 
 
-# Medical Justice System
-Medicine & Justice
 
 
