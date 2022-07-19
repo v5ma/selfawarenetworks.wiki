@@ -3,8 +3,6 @@
 Give me a link to the new page test.
 [Montgomery](https://github.com/v5ma/selfawarenetworks/wiki/Montgomery)
 
-
-
 How to add to the wiki with links & images.
 [Markdown based wiki links & images](https://github.com/v5ma/selfawarenetworks/wiki/Markdown-based-wiki-links-&-images)
 
@@ -14,7 +12,7 @@ Start.Title Self Aware Networks IO
 
 Start.Presentation SAO Slide Deck Key Backup
 
-[Start.Intro.Fractal](https://github.com/v5ma/selfawarenetworks/wiki/Start.Intro.Fractal) Introduction: Neo Mind Cycle: In the ever present beginning of spacetime.
+Start.Intro.Fractal Introduction: Neo Mind Cycle: In the ever present beginning of spacetime.
 
 Start.Intro.BCI The Ultimate Brain Computer Interface
 
@@ -70,9 +68,13 @@ NAPOT.Imaging Medical Imaging, Neural Stimulation, Closed Loop Therapy, Brain Ma
 # Interfacing
 
 
+# Interfacing
+
+Interfacing.Generality Self Similarity of brain areas How can we interface with the brain: David Eagleman
+
+Interface.Thalamus Broccoli Properties example
+
 Interface.Imaging Imaging technologies and stimulation over view
-
-
 
 27x/ My experience with the Brainduino Device. July 2018-2019
 
@@ -119,12 +121,6 @@ https://www.brainstimjrnl.com/article/S1935-861X(21)00825-1/fulltext?fbclid=IwAR
 
 Projects: Child Mind Institute
 
-# Interfacing
-
-Interfacing.Generality Self Similarity of brain areas How can we interface with the brain: David Eagleman
-
-Interface.Thalamus Broccoli Properties example
-
 # Neo Mind Cycle & Neuro Salon events.
 
 Neurotech SF events from 2018 & 2019
@@ -149,30 +145,9 @@ My experience with EEG with the Emotive, Transparent Corp
 
 61x/ Neo Mind Cycle, Scaling Fractal, The Fractal Dissipating Cosmos
 
-62x/ Fractal Vortices
-
-63x/ Chaos fractals
-
-64x/ a fractal is a self repeating pattern, in a sense the universe is a functional fractal, with broad functional similarities at different scales such as a galaxy being a vortex, a planet being a vortex or dissipative system, life being a vortex or a dissipative system in a functional way, every particle
-
-65x/ the universe is a fractal of clocks, a fractal of computation, a fractal of neural networks, or basically like each unit of the cosmos at each scale is self similar in that it's cyclical progression over time includes state changes at each interval of time that increase the information complexity in some area, and increase the overall entropy in another area.
-
-66x/ I saw the beginning of spacetime, or spacetime as a fractal of an ever present beginning, we are forever in the beginning of spacetime, trapped within a single moment, as a fraction or derivative of that moment, with the dimensionality of spacetime having a non-linear chaotic distribution for that inbetween moment.
-
-67x/ we are oscillating fractal folds of spacetime
-
-68x/ space at full speed has no space & no time it just exists statelessly, perhaps as two frames, , but inside or inbetween a non-linear chaotic formation of spacetime that learns forms like inbetween some concept of nothing there is an undecidable chaotic something which makes up everything we can know, see, experience, or conceptualize. The breakdown of holism.
-
-69x/ a planet could be consider to be a fractal of an expanding wave pattern, one end of it, or 70x/ the point where the wave converges is the point where mass emerges
-
-71x/ space as a fractal tree of functions that are isomorphic oscillations or dissipative systems or dipoles literally or dipoles functionally, the whole universe is more simply a fractal of oscillations, every vortex, every dissipative system, every particle is oscillating, like a clock there is some cyclical process, like a cpu some linear progressions or changes emerg & like a neural network interaction of multiple processing nodes some non-linear progressions emerge, but ultimately even non-linear chaos has some linear boundary, random beta decay at short time scales becomes predictable at larger time scales, the unpredictability of radioactive decay at short time scales might mirror how time seems to have a non-linear chaotic
-
-72x/ I think the universe exists only in time as an interval between moments, everything that has form is moving more slowly than light, including spacetime as we perceive it, and this is possible because if you sped everything up to lightspeed, if you combined all matter & antimatter space would take up no space and no time, and we only have spacetime as some fractional representation inbetween the frames of time, with the frame of time being static, unchanging, fixed, the ever present now moment. So in order to exist, we have to have everything in the cosmos occur inbetween the frames of time, sort of like there is no time, and no space in totality but inbetween the totality of non-spacetime there are divisions that pop up where spacetime can exist almost like a hologram with weight & physics or a gradient of fractal interactions that exist like a mirage in the desert, here one moment, but not here in a permanent way, the nature of physical reality is impermanent
-
-73x/ society as a fractal of connectivity between neurons "social connections predict brain structure in a multidimensional free-ranging primate society"
 
 74x/ Cycle 1.x Ilya Prigogine: Whole Brain Physics as a dissipative system
-Consciousness is the entification of a physical information vortex
+Phenominological Consciousness is the rendered & entified volumetric representation of reality by the physical information vortex of the brain.
 
 75x/    Thermodynamics * maximum entropy (convergent integration of information configuration (synaptic cohesion) in a harmonic resonance field)
 
@@ -617,7 +592,3 @@ Ameca + Learning, Programming & Choice Making & Medicine & Justice
 137. Maps of Reality: Thresholds of the Mind, Chaos, Reorganization, Philosophy of the Brain, Mind & Self, Spiral Dynamics
 
 Rashamon Effect: two people see different versions of same evidence
-
-
-
-
