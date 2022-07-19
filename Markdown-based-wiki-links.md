@@ -9,15 +9,15 @@ inside parenthesis () add a full URL such as https://docs.github.com/en/communit
 Adding an image link via Markdown
 1. Open the image in a new window to get the right image url.
 
-
+Examples A & D are embedding the image, examples B & C are linking the image to a label.
 # A 
-[[https://raw.githubusercontent.com/v5ma/picturesforbook/main/18D7D9C9-B682-4962-BF27-94226EE149B1-5440-0000013E80858049.png|alt=networks]]
+[[https://raw.githubusercontent.com/v5ma/picturesforbook/main/18D7D9C9-B682-4962-BF27-94226EE149B1-5440-0000013E80858049.png|alt=Labelnotvisible]]
 
 # B
-[[link | https://raw.githubusercontent.com/v5ma/picturesforbook/main/18D7D9C9-B682-4962-BF27-94226EE149B1-5440-0000013E80858049.png]]
+[[Label is visible | https://raw.githubusercontent.com/v5ma/picturesforbook/main/18D7D9C9-B682-4962-BF27-94226EE149B1-5440-0000013E80858049.png]]
 
 # C
-[networks](https://raw.githubusercontent.com/v5ma/picturesforbook/main/18D7D9C9-B682-4962-BF27-94226EE149B1-5440-0000013E80858049.png)
+[Labelisvisible](https://raw.githubusercontent.com/v5ma/picturesforbook/main/18D7D9C9-B682-4962-BF27-94226EE149B1-5440-0000013E80858049.png)
 
 # D
-![now](https://raw.githubusercontent.com/v5ma/picturesforbook/main/18D7D9C9-B682-4962-BF27-94226EE149B1-5440-0000013E80858049.png)
+![Labelnotvisible](https://raw.githubusercontent.com/v5ma/picturesforbook/main/18D7D9C9-B682-4962-BF27-94226EE149B1-5440-0000013E80858049.png)
