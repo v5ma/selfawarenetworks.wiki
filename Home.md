@@ -26,12 +26,11 @@ Start.Intro.ArtificialIntelligence+XR+BCI
 
 # Fractals
 
-Fractals.Networks Entropy & Fractals : Fractals in Medical Imaging: Functional Isomorphisms at Multiple Scales: Brain Activity Fractal, EEG MEG, & MRI, Waves. The activity of a single cell might be a fractal of multi-cell neural circuit pattern
+Fractals.Networks Entropy & Fractals : Fractals in Medical Imaging: Functional Isomorphisms at Multiple Scales: Brain Activity Fractal, EEG MEG, & MRI, Waves. The activity of a single cell might be a fractal of multi-cell neural circuit pattern eeg, meg, mri, anatomy, functional anatomy
 
-Fractals.Physics 1/F EEG Functional Fractal
+Fractals.Physics 1/F Magnitude/Frequency EEG to Spacetime to life to atoms
 
-Fractals.Morphology (Retina/Greymatter, Dendrite/hand)
-
+Fractals.Morphology (Retina/Greymatter, Dendrite/hand, SensorThresholds/Transmitters)
 
 Fractals.Phases tonic, phasic, inhibited, a multi-scale pattern **_fractal_**
 
@@ -41,46 +40,50 @@ Fractals.Focusing A pattern recorded from a small portion of the cortex looks li
 
 COT.Theory Information Theory x Computational Biology
 
+COT.Fourier Slice Transform
+
+COT.Holography 
+
+29x/ Diffusion Tensor Imaging,
+
+COT.Tomography
+
 COT.Reality Cells transmit phase changes not spikes
 
 COT.Solitons mechanical waves are fractals of other types of waves, like electromagnetic waves, a different scale of wave a
 ctivity
 
-12x/ 
+COT.Receptor to Cells to Neural Circuit to Cortical Column to Oscillating groups
 
-13x/ Receptor to Cells to Neural Circuit to Cortical Column to Oscillating groups
+# NAPOT Neural Array Projection Oscillating Tomography
 
-14x/ brain learns scale invariant patterns
+NAPOT.Scale brain learns scale invariant patterns
 
-15x/ eeg, meg, mri, anatomy, functional anatomy
+NAPOT.Activation LTP as Synaptic Morphology activated by Phase Transmission the output of a phase from one neuron to the next array of neurons could be considered to be some fractal reduction of the APsyn, perhaps, so the AP fires, and then it distributes its signal across all the branches of the exit terminal to the downstream connected neurons,
 
-16x/ the output of a phase from one neuron to the next array of neurons could be considered to be some fractal reduction of the APsyn, perhaps, so the AP fires, and then it distributes its signal across all the branches of the exit terminal to the downstream connected neurons,
+NAPOT.Exit bumping each of them, but perhaps the total signal strength transmitted is somehow divided by each of the branches so that it is dissipating its energy spatially
 
-17x/ bumping each of them, but perhaps the total signal strength transmitted is somehow divided by each of the branches so that it is dissipating its energy spatially
+NAPOT.Imaging Medical Imaging, Neural Stimulation, Closed Loop Therapy, Brain Machine Interfaces
 
-18x/ Medical Imaging, Neural Stimulation, Closed Loop Therapy, Brain Machine Interfaces
+# Interfacing
 
-19x/ How can we interface with the brain: David Eagleman
 
-20x/ Medicine & Justice
+Interface.Imaging Imaging technologies and stimulation over view
 
-21x/ Fourier Slice Transform,
+Interfacing.Generality Self Similarity of brain areas How can we interface with the brain: David Eagleman
 
-22x/ Holography,
+Interface.Thalamus Broccoli Properties example
 
-23x/ Tomography,
 
-24x/ Broccoli Properties example
 
-25x/ Projects: Child Mind Institute
 
-26x/ Imaging technologies and stimulation over view
+Projects: Child Mind Institute
+
+
 
 27x/ My experience with the Brainduino Device. July 2018-2019
 
 28x/ Neuropype Tim Mullen
-
-29x/ Diffusion Tensor Imaging,
 
 30x/ MEG
 
@@ -108,29 +111,25 @@ ctivity
 
 42x/ Neurable
 
-43x/ Brainduino
-
 44x/ Openbci interview + OpenBCI & Valve Story
 
 45x/ Jack Gallant
 
 46x/ fmri
 
-47x/ Kelly Peng,
-
 48x/ TMS Transcranial Magnetic Stimulation
 
 https://www.brainstimjrnl.com/article/S1935-861X(21)00825-1/fulltext?fbclid=IwAR0nb8cIZ7X0EXLhGeHrDoH91j4dUu09XIl7inXY6jXOk3xv8vuldhjloIs#%20
 
-49x/ 
+# Neo Mind Cycle & Neuro Salon events.
 
-50x/ Neurotech SF events from 2018 & 2019
+Neurotech SF events from 2018 & 2019
 
-51x/ Neo Mind Cycle in 2012-2014 the scope
+Neo Mind Cycle in 2012-2014 the scope
 
-52x/ Neo Mind Cycle: Nerve Gear the ultimate Brain Computer Interface
+Neo Mind Cycle: Nerve Gear the ultimate Brain Computer Interface
 
-53x/ My experience with EEG with the Emotive, Transparent Corp
+My experience with EEG with the Emotive, Transparent Corp
 
 54x/ 160. 2012 Dedicated my life to solving how to build Neural Lace or Nere Gear first, then 55x/ Artificial Cortex, then Artificial Brains, this book represents a small summary of the
 
@@ -613,6 +612,7 @@ Ameca + Learning, Programming & Choice Making & Medicine & Justice
 Rashamon Effect: two people see different versions of same evidence
 
 
-
+# Medical Justice System
+Medicine & Justice
 
 
