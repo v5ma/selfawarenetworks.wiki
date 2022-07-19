@@ -1,9 +1,6 @@
 # The Self Aware Networks Institute Wiki on github!
 
-Give me a link to the new page test.
-[Montgomery](https://github.com/v5ma/selfawarenetworks/wiki/Montgomery)
-
-How to add to the wiki with links & images.
+How to add links & images to this wiki.
 [Markdown based wiki links & images](https://github.com/v5ma/selfawarenetworks/wiki/Markdown-based-wiki-links-&-images)
 
 # Start
