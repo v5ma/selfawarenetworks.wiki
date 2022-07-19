@@ -1,6 +1,8 @@
 Welcome to the selfawarenetworks wiki!
 
-Give me a link to the new page test. [[Montgomery|Home of Montgomery]]
+Give me a link to the new page test.
+[Montgomery](https://github.com/v5ma/selfawarenetworks/wiki/Montgomery)
+
 
 c0000x/ Self Aware Networks IO 
 
