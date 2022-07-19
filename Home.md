@@ -1,4 +1,4 @@
-The Self Aware Networks Institute wiki on github!
+# The Self Aware Networks Institute Wiki on github!
 
 Give me a link to the new page test.
 [Montgomery](https://github.com/v5ma/selfawarenetworks/wiki/Montgomery)
@@ -8,15 +8,21 @@ How to add to the wiki with links & images.
 
 # Start
 
-Start.1 Self Aware Networks IO 
+Start.Title Self Aware Networks IO 
 
-Start.2 SAO Slide Deck Key Backup
+Start.Presentation SAO Slide Deck Key Backup
 
-Start.3 Introduction
+Start.Intro.Vision Introduction: Neo Mind Cycle: In the ever present beginning of spacetime.
 
-Start.4 Neo Mind Cycle: In the ever present beginning of spacetime.
+Start.Intro.BCI The Ultimate Brain Computer Interface
 
-Start.5 The Ultimate Brain Computer Interface
+Start.Intro.Neurophysics
+
+Start.Intro.Gravity&QuantumPhysics
+
+Start.Intro.ArtificialIntelligence
+
+Start.Intro.ArtificialIntelligence+XR+BCI
 
 # Fractals
 
@@ -605,6 +611,7 @@ Ameca + Learning, Programming & Choice Making & Medicine & Justice
 
 137. Maps of Reality: Thresholds of the Mind, Chaos, Reorganization, Philosophy of the Brain, Mind & Self, Spiral Dynamics
 Rashamon Effect: two people see different versions of same evidence
+
 
 
 
