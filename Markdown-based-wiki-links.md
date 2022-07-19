@@ -10,14 +10,14 @@ Adding an image link via Markdown
 1. Open the image in a new window to get the right image url.
 
 
-
+A
 [[https://raw.githubusercontent.com/v5ma/picturesforbook/main/18D7D9C9-B682-4962-BF27-94226EE149B1-5440-0000013E80858049.png|alt=networks]]
 [[link | alt=]]
 
 
-
+B
 [networks](https://raw.githubusercontent.com/v5ma/picturesforbook/main/18D7D9C9-B682-4962-BF27-94226EE149B1-5440-0000013E80858049.png)
 
 
-
+C
 ![now](https://raw.githubusercontent.com/v5ma/picturesforbook/main/18D7D9C9-B682-4962-BF27-94226EE149B1-5440-0000013E80858049.png)
