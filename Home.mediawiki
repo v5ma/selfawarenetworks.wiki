@@ -1,6 +1,6 @@
 Welcome to the selfawarenetworks wiki!
 
-Give me a link to the new page test. [[Title test|Montgomery]]
+Give me a link to the new page test. [[Montgomery|Home of Montgomery]]
 
 c0000x/ Self Aware Networks IO 
 
