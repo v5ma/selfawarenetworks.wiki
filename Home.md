@@ -2,6 +2,8 @@ Welcome to the selfawarenetworks wiki!
 
 Give me a link to the new page test.
 [Montgomery](https://github.com/v5ma/selfawarenetworks/wiki/Montgomery)
+
+How to add to the wiki with links & images.
 [Markdown based wiki links & images](https://github.com/v5ma/selfawarenetworks/wiki/Markdown-based-wiki-links-&-images)
 
 c0000x/ Self Aware Networks IO 
