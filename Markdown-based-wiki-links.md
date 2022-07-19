@@ -8,7 +8,7 @@ inside parenthesis () add a full URL such as https://docs.github.com/en/communit
 
 Adding an image link via Markdown
 
-[[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
+[[https://github.com/v5ma/picturesforbook/18D7D9C9-B682-4962-BF27-94226EE149B1-5440-0000013E80858049.png|alt=networks of the brain]]
+[[link | alt=]]
 
-Just copy the file path in github from the web
-[networks of the brain](https://github.com/v5ma/picturesforbook)/18D7D9C9-B682-4962-BF27-94226EE149B1-5440-0000013E80858049.png
+[networks of the brain](https://github.com/v5ma/picturesforbook/18D7D9C9-B682-4962-BF27-94226EE149B1-5440-0000013E80858049.png)
