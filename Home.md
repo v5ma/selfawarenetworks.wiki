@@ -3,6 +3,8 @@
 Give me a link to the new page test.
 [Montgomery](https://github.com/v5ma/selfawarenetworks/wiki/Montgomery)
 
+
+
 How to add to the wiki with links & images.
 [Markdown based wiki links & images](https://github.com/v5ma/selfawarenetworks/wiki/Markdown-based-wiki-links-&-images)
 
@@ -12,7 +14,7 @@ Start.Title Self Aware Networks IO
 
 Start.Presentation SAO Slide Deck Key Backup
 
-Start.Intro.Vision Introduction: Neo Mind Cycle: In the ever present beginning of spacetime.
+[Start.Intro.Fractal](https://github.com/v5ma/selfawarenetworks/wiki/Start.Intro.Fractal) Introduction: Neo Mind Cycle: In the ever present beginning of spacetime.
 
 Start.Intro.BCI The Ultimate Brain Computer Interface
 
