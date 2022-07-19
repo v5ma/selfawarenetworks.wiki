@@ -64,9 +64,6 @@ NAPOT.Imaging Medical Imaging, Neural Stimulation, Closed Loop Therapy, Brain Ma
 
 # Interfacing
 
-
-# Interfacing
-
 Interfacing.Generality Self Similarity of brain areas How can we interface with the brain: David Eagleman
 
 Interface.Thalamus Broccoli Properties example
