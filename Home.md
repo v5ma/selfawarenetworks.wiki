@@ -1,4 +1,4 @@
-Welcome to the selfawarenetworks wiki!
+The Self Aware Networks Institute wiki on github!
 
 Give me a link to the new page test.
 [Montgomery](https://github.com/v5ma/selfawarenetworks/wiki/Montgomery)
