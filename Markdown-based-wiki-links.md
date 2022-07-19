@@ -14,7 +14,7 @@ Adding an image link via Markdown
 [[https://raw.githubusercontent.com/v5ma/picturesforbook/main/18D7D9C9-B682-4962-BF27-94226EE149B1-5440-0000013E80858049.png|alt=networks]]
 
 # B
-[[link | alt=]]
+[[link | https://raw.githubusercontent.com/v5ma/picturesforbook/main/18D7D9C9-B682-4962-BF27-94226EE149B1-5440-0000013E80858049.png]]
 
 # C
 [networks](https://raw.githubusercontent.com/v5ma/picturesforbook/main/18D7D9C9-B682-4962-BF27-94226EE149B1-5440-0000013E80858049.png)
