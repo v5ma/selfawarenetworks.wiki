@@ -11,13 +11,13 @@ Adding an image link via Markdown
 
 Examples A & D are embedding the image, examples B & C are linking the image to a label.
 # A 
-[[https://raw.githubusercontent.com/v5ma/picturesforbook/main/18D7D9C9-B682-4962-BF27-94226EE149B1-5440-0000013E80858049.png|alt=Labelnotvisible]]
+[[https://raw.githubusercontent.com/v5ma/picturesforbook/main/18D7D9C9-B682-4962-BF27-94226EE149B1-5440-0000013E80858049.png|alt=Textnotvisible]]
 
 # B
 [[Label is visible | https://raw.githubusercontent.com/v5ma/picturesforbook/main/18D7D9C9-B682-4962-BF27-94226EE149B1-5440-0000013E80858049.png]]
 
 # C
-[Labelisvisible](https://raw.githubusercontent.com/v5ma/picturesforbook/main/18D7D9C9-B682-4962-BF27-94226EE149B1-5440-0000013E80858049.png)
+[Text is visible](https://raw.githubusercontent.com/v5ma/picturesforbook/main/18D7D9C9-B682-4962-BF27-94226EE149B1-5440-0000013E80858049.png)
 
 # D
-![Labelnotvisible](https://raw.githubusercontent.com/v5ma/picturesforbook/main/18D7D9C9-B682-4962-BF27-94226EE149B1-5440-0000013E80858049.png)
+![Label not visible](https://raw.githubusercontent.com/v5ma/picturesforbook/main/18D7D9C9-B682-4962-BF27-94226EE149B1-5440-0000013E80858049.png)
