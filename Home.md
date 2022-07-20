@@ -1,3 +1,5 @@
+
+
 # The Self Aware Networks Institute Wiki on github!
 
 To start with I am going to just link text notes to this table of contents, then those notes will be replace with new wiki pages. It's a matter of prioritizing organization over format in the order of operations.
@@ -22,7 +24,7 @@ Start.Intro.BCI The Ultimate Brain Computer Interface
 
 Start.Intro.Neurophysics
 
-Start.Intro.Gravity
+[Start.Intro.Gravity](https://github.com/v5ma/selfawarenetworks/wiki/Start.Intro.Gravity)
 
 
 Start.Intro.ArtificialIntelligence
