@@ -165,33 +165,9 @@ Cognition as the dissipation of energy via oscillation, neurons doing collective
 
 equation for cognition, qualia (internal representations) & phenomenal consciousness
 
-The retina, the cortical column, the entorhinal-hippocampus, and the gray matter are each functional fractals of the same pattern at different scales, with jeff hawkins building slow changing reference frames at high levels for sorting fast changing sensory inputs
 
-Virus's & RNA behaving like fractal Antennas
-
-hand is a fractal of a dendrite
-
-every part of the brain and the cosmos is a fractal of a dipole, a fractal of a vortex, a fractal dissipative system, a fractal of a magnet, fractal loops, fractal brain activity loops
-
-cancer could be considered to be a fractal of fascism
-
-the synapse as a fractal of the neuron, the neuron as a fractal of the cortical column, and the cortical column as a fractal of whole brain activity, and the brain as a fractal of the person
 
 A neuron is transmitting its learned synaptic morphology as a phase change, or its learned network connections to the rest of the network when it fires.
-
-In a thousand brains theory you have many self similar copies of the same brain activity distributed in many areas, this idea is supported in link to study about memories "A SIngle memory is stored across many connected brain regions " paper "Brain-wide mapping reveals that engrams for a single memory are distributed across multiple brain regions"
-
-The brain as a series of fractal sensor arrays to magnify their inceptive fields onto other sensor arrays that de-magnify the incoming signal to focus -attention schema fractal
-
-A person is a fractal of a neuron, or even a tcell can grow arms & legs to crawl or swim inside the body to its destination, neurons, in time lapse photograph to me look a little bit more Octopus like than human like.
-
-A tcell could be considered a fractal of a public servant like a cop, a soldier, a medic, with abilities to attack or heal
-
-Vladimir Putin is a fractal of cancer. Meaning fascist colonialism is what cancer does, actually & literally.
-
-Neurons oscillate, but so do quantum particles, the fabric of space itself oscillates, the oscillation seems to be connected to the existence of time, as change that happens everywhere because of universal oscillation at all scales. perhaps time isn't a linear thing but instead a transformation that results from a fundamental interaction between 2 or more states that cannot be in balance as some axiomatic property which I prefer to think of as the undecidability of exis/tence, or the impossibility of nothing.
-
-The person: Fractal functional isomorphisms, eye to neuron, neuron to hand
 
 The Neuronal Dynamics of Consciousness
 
