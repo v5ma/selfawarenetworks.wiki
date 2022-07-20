@@ -3,8 +3,8 @@
 How to add links & images to this wiki.
 [Markdown based wiki links & images](https://github.com/v5ma/selfawarenetworks/wiki/Markdown-based-wiki-links-&-images)
 
-[]
-()
+For links Text goes in the bracket, link goes in the parenthesis.
+[]() 
 
 # Start
 
