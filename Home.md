@@ -16,6 +16,7 @@ Start.Intro.BCI The Ultimate Brain Computer Interface
 Start.Intro.Neurophysics
 
 Start.Intro.Gravity&QuantumPhysics
+[Gravity is gradient time dilation at the particle & atomic scale](https://github.com/v5ma/selfawarenetworks/blob/76a5ab76ce79ed797fa5ebb0818e84f76900dd80/a0033z.md)
 
 Start.Intro.ArtificialIntelligence
 
