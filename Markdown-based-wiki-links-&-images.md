@@ -23,3 +23,6 @@ Examples A & D are embedding the image into the page, examples B & C are linking
 
 # D
 ![Label not visible](https://raw.githubusercontent.com/v5ma/picturesforbook/main/18D7D9C9-B682-4962-BF27-94226EE149B1-5440-0000013E80858049.png)
+
+# E
+[[https://raw.githubusercontent.com/v5ma/picturesforbook/main/18D7D9C9-B682-4962-BF27-94226EE149B1-5440-0000013E80858049.png]]
