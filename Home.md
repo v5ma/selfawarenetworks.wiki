@@ -27,17 +27,12 @@ Start.Intro.Gravity&QuantumPhysics
 [I think Quantum Gravity is the result of space warping around oscillator flows,]
 (https://github.com/v5ma/selfawarenetworks/blob/9e9299b9894d0d1c4c289f883113cd16adcbab96/a0018z.md)
 
-[Einstein's Gravitational Redshift ]
+[Einstein's Gravitational Redshift]
 (https://github.com/v5ma/selfawarenetworks/blob/e84c247b5a9a0f1d24bb41048368e1eba032c1a1/a0070z.md)
 
 [Lets consider how gravity as a quantum gradient time dilation is pressurizing the spacetime field, and imagine how depressuring space might cause lift, or expansion.]
 (https://github.com/v5ma/selfawarenetworks/edit/main/a0397z.md)
 
-[]
-()
-
-[]
-()
 
 Start.Intro.ArtificialIntelligence
 
