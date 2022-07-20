@@ -6,7 +6,7 @@ How to add links & images to this wiki.
 For links Text goes in the bracket, link goes in the parenthesis. No space between the bracket & parenthesis.
 [] () 
 
-To embed Image into the page paste a full image link into double brackets [[ ]] 
+To embed Image into the page paste a full image link into double brackets [ [ ] ] no spaces
 
 # Start
 
