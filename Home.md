@@ -1,5 +1,7 @@
 # The Self Aware Networks Institute Wiki on github!
 
+To start with I am going to just link text notes to this table of contents, then those notes will be replace with new wiki pages. It's a matter of prioritizing organization over format in the order of operations.
+
 How to add links & images to this wiki.
 [Markdown based wiki links & images](https://github.com/v5ma/selfawarenetworks/wiki/Markdown-based-wiki-links-&-images)
 
