@@ -41,7 +41,7 @@ COT.Fourier Slice Transform
 
 COT.Holography 
 
-29x/ Diffusion Tensor Imaging,
+COT.Diffusion Tensor Imaging,
 
 COT.Tomography
 
