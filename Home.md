@@ -186,6 +186,7 @@ A neuron is transmitting its learned synaptic morphology as a phase change, or i
 The Neuronal Dynamics of Consciousness
 
 A new framework for how neural correlations could render reality.
+**Grid Cells, Tensors, Taylor Series, Information Theory, Rendering**
 
 Rethinking the brain What can cells do: Jon Lief: More than folks think: Jon Lief on Cells.
 
