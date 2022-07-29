@@ -165,7 +165,8 @@ EEG, Neurable, EEG Gaming didn’t work because the brain increases in energy ef
 
 
 Cycle 1.x Ilya Prigogine: Whole Brain Physics as a dissipative system
-Phenomenological Consciousness is the rendered & entified volumetric representation of reality by the physical information vortex of the brain.
+**Entified**
+Phenomenological Consciousness is the rendered & temporally entified volumetric representation of reality passing between Oscillating Neural Arrays that Project or Incept Renderings to subsequent Oscillating Neural Arrays that "perceive" in their receptive field the information of the previous arrays. Rendered information is perceived in the oscillating sequences of neural arrays in physical information vortex of the brain, resulting in the generation of phenomenological consciousness.
 
 Thermodynamics * maximum entropy (convergent integration of information configuration (synaptic cohesion) in a harmonic resonance field)
 
