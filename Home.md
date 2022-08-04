@@ -594,5 +594,7 @@ AQAL for Artifial Neurology: (Ken Wilber)
 Rashamon Effect: two people see different versions of same evidence
 
 # Notes
+
 [Oscillat](https://github.com/v5ma/selfawarenetworks/wiki/oscillat) 
+
 [Graphy](https://github.com/v5ma/selfawarenetworks/wiki/graphy) 
