@@ -1,3 +1,14 @@
+[Home](https://github.com/v5ma/selfawarenetworks/wiki)
+
+How to add links & images to this wiki with Markdown
+
+To create links the link text goes in the bracket, and the link goes in the parenthesis. There is no space between the bracket & parenthesis.
+[] () 
+
+To embed Image into the page paste a full image link into double brackets [ [ ] ] no spaces
+
+Recap:
+
 Adding links to wiki pages with Markdown
 
 Create a title inside brackets []
