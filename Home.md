@@ -84,8 +84,6 @@ A new model of a neuron
 Solitons + Hodkin & Huxley
 Dendrite to MVR
 
-
-
 NAPOT.Activation LTP as Synaptic Morphology activated by Phase Transmission the output of a phase from one neuron to the next array of neurons could be considered to be some fractal reduction of the APsyn, perhaps, so the AP fires, and then it distributes its signal across all the branches of the exit terminal to the downstream connected neurons,
 
 NAPOT.Scale brain learns scale invariant patterns, from synapse to whole brain
@@ -129,8 +127,6 @@ Projects: Child Mind Institute & the vision of future global standardization for
 
 Cycle 1.x Ilya Prigogine: Whole Brain Physics as a dissipative system
 
-
-
 Thermodynamics * maximum entropy (convergent integration of information configuration (synaptic cohesion) in a harmonic resonance field)
 
 The number of possible states range from a single oscillation, between existence and non-existence, between 0 and 1
@@ -139,11 +135,9 @@ Why is the brain a Finite State Machine? The total sum of all possible calculati
 
 Maximum extropy divergent dissipative chaotic resonance
 
-Thermodynamics, Dissipation 
+I imagine cognition as the thermodynamic dissipation of information patterns as burstlets, tonic, phasic, high phasic, and inhibitions via oscillation.
 
-
-
-Cognition as the dissipation of energy via oscillation, neurons doing collective memory sensation via oscillation + learning via changing connections that encode oscillatory patterns.
+neurons doing collective memory sensation via oscillation + learning via changing connections that encode oscillatory patterns.
 
 Equation for cognition, qualia (internal representations) & phenomenal consciousness
 
