@@ -12,11 +12,25 @@ This note is a map to most of the notes that mention NAPOT in some form, but it 
 
 In my notes hosted on github I refer to it also as Neural Oscillatory Tomography, Neural Oscillation Tomography, Neural Array Projection Tomography, Neural Array-Projection Tomography (hyphen), and Conceptual Tomography, Neural Array Oscillating Projection Tomography
 
-NAPOT is the theory from which existing artificial neural network architectures can be adapted to become Sentient or Conscious & Self Aware Neural Networks with internal representations, internal thoughts, feelings, images, sounds, tastes, smells, animal or human level experiences and so on.
+NAPOT is the theory that is going to back the creation of novel new neural network code, or the code changes from which existing artificial neural network architectures can be adapted to become Sentient or Conscious & Self Aware Neural Networks with internal representations, internal thoughts, feelings, images, sounds, tastes, smells, animal or human level experiences and so on.
 
-NAPOT is not just about how the brain perceives it's own representations, but it's also how memories scale from synaptic connections to the whole brain, it's also about how information flows through the mind and its connected in the networks of the brain via oscillations.
+# NAPOT is not just about how the brain perceives it's own representations, but it's also how memories scale from synaptic connections to the whole brain
 
-I wrote down somewhere in the notes on github how it differs from deep neural networks in general and graph neural networks, I need to add more about other types of neural networks that it differents from and essentially I am comparing what the brain does to the Fourier Projection Slice Theorem, or to a combination of neural network rendering (think along the lines of NeRF, or Plenoxels or Gan Synthesis or Point Clouds Rendering and combine that with 3D Semantic Segmentation or 3D Object Segmentation + Classification, PointNet++ being an example.)
+NAPOT is also about how information flows through the mind and is connected in the networks of the brain via oscillations.
+
+It's about how flow of information transforms from brain activity into the actual picture of what you see, and your whole experience of reality, through neural oscillatory tomography.
+
+Insert references to Networks of the Brain
+
+I wrote down somewhere in the notes on github how it differs from deep neural networks in general and graph neural networks.
+
+I need to add more about other types of neural networks that it differents from.
+
+Part of the idea of NAPOT comes from the Fourier Projection Slice Theorem.
+
+Notice the word Projection is in both NAPOT: Neural Array Projection Oscillation Tomography, and in the phrase Fourier Projection Slice Theorem. That's intentional.
+
+Essentially I am comparing what the brain does to the Fourier Projection Slice Theorem, or to a combination of neural network rendering (think along the lines of NeRF, or Plenoxels or Gan Synthesis (think of the Avocado Chair example rendered by OpenAi's GP3) or Point Cloud Renderings, and combine that with 3D Semantic Segmentation or 3D Object Segmentation + Classification, PointNet++ being an example where points in a 3D representation are segmented into objects & classified.)
 
 The term or variants of the term appear in the following notes
 

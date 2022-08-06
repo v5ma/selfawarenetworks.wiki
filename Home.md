@@ -74,6 +74,8 @@ COT.Receptor to Cells to Neural Circuit to Cortical Column to Oscillating groups
 
 # N.A.P.O.T.: Neural Array Projection Oscillation Tomography: The NeuroPhysics of Phenominological Consciousness
 
+[napot](https://github.com/v5ma/selfawarenetworks/wiki/napot)
+
 a0053z
 # The Phasic Tonic Relationship.
 
