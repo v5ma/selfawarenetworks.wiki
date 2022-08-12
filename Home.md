@@ -506,6 +506,10 @@ Low Persistence
 
 John Carmack: Why I think he went from VR to AI, meaning that I think of how a VR headset works as a possible building block for understanding that the human mind has to create representations of reality, sort of like a game engine, for your eyes to see in the VR headset. The analogy of what a VR set is doing, rendering your perspective, based on your head position, gives us something to think about, in terms of how the rendering in our minds has to change with our head & eye position.
 
+This next article connects to VR & Carmack, because they are talking about eye images having a stable rendering (without using the word rendering) when you rotate your head, that is what VR does it renders the image based on your head position & head orientation with low latency, and low persistence, so your vision of the world seems to be stable as you move your head, but for that to happen the image rendered in the organisms brain needs to be updated with the eye position
+
+"Object representation in a gravitational reference frame" https://www.biorxiv.org/content/10.1101/2022.08.06.503060v1
+
 Photogrammetry, Videogrammetry
 
 Lightfield
