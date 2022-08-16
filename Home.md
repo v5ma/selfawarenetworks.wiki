@@ -508,7 +508,11 @@ John Carmack: Why I think he went from VR to AI, meaning that I think of how a V
 
 This next article connects to VR & Carmack, because they are talking about eye images having a stable rendering (without using the word rendering) when you rotate your head, that is what VR does it renders the image based on your head position & head orientation with low latency, and low persistence, so your vision of the world seems to be stable as you move your head, but for that to happen the image rendered in the organisms brain needs to be updated with the eye position
 
-"Object representation in a gravitational reference frame" https://www.biorxiv.org/content/10.1101/2022.08.06.503060v1
+"Object representation in a gravitational reference frame"
+"Gravitational tuning depended on vestibular/somatosensory but also visual cues, consistent with previous evidence that IT processes scene cues for gravity’s orientation. In addition to stability across image rotations, an internal gravitational reference frame is important for physical understanding of a world where object position, posture, structure, shape, movement, and behavior interact critically with gravity."
+https://www.biorxiv.org/content/10.1101/2022.08.06.503060v1
+
+What is interesting is that if you combine the idea that your brain is doing gravitational reference frames with the book "A Thousand Brains" that suggests that every cortical column in the brain is creating reference frames to manage the spatial position & orientation of every 3D semantically segmented objected in your ecosystem, including everything you are seeing, hearing, smelling, touching, feeling, tasting, or balancing on, then you have to imagine the possibility that a gravitational reference frame is either calculated in each cortical column, or transmitted to each cortical column involved in processing your environment.
 
 Photogrammetry, Videogrammetry
 
