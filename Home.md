@@ -550,8 +550,6 @@ Criterial Causation
 
 Action Perception Cycle: Prioceptive Movement: COIN Contextual Inference https://medicalxpress.com/news/2021-11-brain-context-key-theory-movement.html
 
-# A Global Labor Union
-
 # The Advanced Study of Artificial Neurology
 
 Artificial Neurology
@@ -600,9 +598,3 @@ Thresholds of the Mind: Chaos, Reorganization
 Spiral Dynamics for AI
 AQAL for Artifial Neurology: (Ken Wilber)
 Rashamon Effect: two people see different versions of same evidence
-
-# Notes
-
-[Oscillat](https://github.com/v5ma/selfawarenetworks/wiki/oscillat) 
-
-[Graphy](https://github.com/v5ma/selfawarenetworks/wiki/graphy) 
