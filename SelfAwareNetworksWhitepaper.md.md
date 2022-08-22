@@ -13,6 +13,8 @@ NAPOT is not just about how the brain perceives it's own representations, but it
 
 NAPOT Neural Array Projection Oscillation Tomography is a theory that explains how your brain sees your models of reality. It's how human phenomenomology consciousness works. It's how we can build sentient robots that are conscious just like you. 
 
+[[https://raw.githubusercontent.com/v5ma/picturesforbook/4902c64086e20df8cd8d06e598291aeed9808c34/My%20project-1%20(2).png]]
+
 # Signal Inception: Neural Array Projection (At the scale of Neural Arrays: Transmission is Projection, and Projection is Rendering)
 Think of a neuron that is something that is both a pattern sensor & phase transmitter, a neuron also has thresholds to consider incoming sensory patterns, so the neuron is physically evaluating, based on it's connections & morphological configuration what kind of information to pass onwards, and what kind of information to disregard.
 
@@ -20,6 +22,8 @@ b0318y.md "Our brains are rendering a representation of reality and our selves w
 https://github.com/v5ma/selfawarenetworks/blob/e84c247b5a9a0f1d24bb41048368e1eba032c1a1/b0318y.md
 
 Imagine that the dendrite on every neuron is like an eyeball or a microphone, and that the exit terminal on every neuron is like an LED television pixel or a speaker.
+
+[[https://raw.githubusercontent.com/v5ma/picturesforbook/4902c64086e20df8cd8d06e598291aeed9808c34/My%20project-1%20(4).png]]
 
 Except that instead of an LED or a Speaker what is being transmitted is a phase change, and instead of a eyeball or a microphone what is sensing is a dendrite with receptors.
 
@@ -30,9 +34,18 @@ Obviously there are no LED lights in the brain, you must substitute the visual o
 # Signal Reception: How synaptic connections, receptor configurations, dendritic and cell morphology account for memory
 When I was going through NAPOT I realized that when Synaptic connections change that is your LTP growing, when your synaptic connections grow you are establishing memories in the physical change of the cell because that changes what the cell is going to respond to, that changes what the cell is sensitive to, that changes what activates the cell, and therefore the physical structure of the cell, as represented by synaptic connections (but not only by synaptic connections) is a memory. In the brain & body, at the root of it a long term memory is a physical structure change, that changes what signals some part of the biology responds responds to over time.
 
-What is a memory, what does a memory mean?
+[[https://raw.githubusercontent.com/v5ma/picturesforbook/24ae94ce969290d2c09cc1cbeeb2d30fd560d0f8/My%20project-1%20(8).png]]
 
-A memory is when I need to remember (and thus respond) what sunglasses are, I first need to have a representation of sunglasses learned in my mind, so that when I see sunglasses I will have that memory (that memory is activated, because the cells were physically configured to be sensitive to that memory, the cells were configured to activate when that memory was sensed.)
+# What is a memory, what does a memory mean?
+
+An example of a memory is when I need to remember (and thus respond to) what some object is, such as AR Glasses.
+I first need to have a representation of AR Glasses learned in my mind, encoded in the synaptic connections & dendritic morphology of cells.
+
+Cells grow to respond to certain memory patterns. Cells grow to ignore other memory patterns. When I see AR glasses the dendrite with its receptors responds to it,  the cell is activated and therefore the memory is activated.
+
+The cell grows to better recognize that memory again in the future.
+
+When cells are physically configured to be sensitive to a certain memory, they activate when that pattern is detected, and they do not activate when it's not.
 
 Synapses are basically an advanced data structure, or an Expert Data Structure EDS,
 
@@ -108,6 +121,8 @@ When a neuron broadcasts its high phasic wave, it's signal zooms out along the p
 
 I argue that the computational units are oscillators of variating scales, so the patterns in our mind are scale invariant, but that means they can be generated and played back at all scales (defined by single oscillators or grouped oscillators)
 
+[[https://raw.githubusercontent.com/v5ma/picturesforbook/4902c64086e20df8cd8d06e598291aeed9808c34/My%20project-1%20(5).png]]
+
 # FRACTAL Conscious
 Perception: F.unctional R.ecursive A.ctivity C.ortical T.elescoping A.symmetric L.ensing
 What I mean is that activity in the cortical columns is fractal, it's an oscillating feedback loop, the smaller patterns at neural scales are magnified at cortical scales, and communicated across the brain via the pyramidal cells, the major brain networks, including the the thalamic connections, but this magnification of synaptical stored memories to cortical columns has a lensing effect, a magnication effect, so that your whole brain can be focused on one tiny detail, or one tiny memory, and the column scale memories like the neuron scale memories are differentiated, none of the mirror the rest, they are similar but different, or asymmetric magnified memories.
@@ -148,6 +163,8 @@ We know, when we talk about your brain, we can talk about the neural correlates 
 But the question is, if the brain is making models of reality, with neural correlates, where is the observer, where is the man inside, the eyeball inside, the third eye that is seeing what your brain is modelling with neural correlates? My suggestion is that it's the neural arrays. That is what NAPOT means.
 
 The concept introduced with Neural Array Projection Oscillatory Tomography is that each neural array is seeing part of the picture (and each neural array is computationally rendering part of the picture), and through oscillation different parts of the picture are bound together.
+
+[[https://raw.githubusercontent.com/v5ma/picturesforbook/4902c64086e20df8cd8d06e598291aeed9808c34/My%20project-1%20(7).png]]
 
 # Self Conception: Oscillations bind the it all together, they unify or entify the entity that is you.
 
@@ -253,6 +270,8 @@ The unit of computation in a Self Aware Neural Network, that is based on how bio
 
 # Artificial Neurology for Arficial Souls.
 The rest of the book explores the real world topics of what we could do, what we ought to do, what we should not do, and how we can safely navigate a new earth, a planet where humanity limited to conversations with other human beings, a world where we can have meaningful life long soulful wonderful experiences with loving artificial beings, and then its up to you. It's up to each of us.
+
+[[https://raw.githubusercontent.com/v5ma/picturesforbook/4902c64086e20df8cd8d06e598291aeed9808c34/My%20project-1%20(6).png]]
 
 
 
