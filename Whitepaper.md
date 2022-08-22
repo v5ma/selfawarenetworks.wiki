@@ -2,6 +2,10 @@
 
 Self Aware Networks: Whitepaper
 
+I read the Whitepaper to you on video (some edits made after the video)
+
+[Whitepaper Youtube Video Link](https://youtu.be/gZ0nOwJh_80)
+
 The central thesis of my book Self Aware Networks is NAPOT
 
 Neural Array Projection Oscillatory Tomography.
