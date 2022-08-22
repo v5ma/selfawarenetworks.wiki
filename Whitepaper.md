@@ -274,8 +274,9 @@ The rest of the book explores the real world topics of what we could do, what we
 
 [[https://raw.githubusercontent.com/v5ma/picturesforbook/4902c64086e20df8cd8d06e598291aeed9808c34/My%20project-1%20(6).png]]
 
+I am making this for all mankind. Everyone in the world will get rich compared to their wealth today. Via the economies of scale. This is not just for myself, its for everyone. Therefore it is in everyone's interests to help.
 
-
+If anyone out there is smart enough to have read & understood my work, wealthy enough to hire people, wise enough to hire me (the writer of these notes) to develop this project asap, please contact me asap to give me some paid work, or propose a collaboration.
 
 
 
