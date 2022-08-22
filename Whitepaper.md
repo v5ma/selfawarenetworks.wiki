@@ -10,7 +10,7 @@ NAPOT is how we can build phenomenologically conscious Self Aware Neural Network
 
 NAPOT is the theory from which existing artificial neural network architectures can be adapted to become sentient Self Aware Neural Networks with internal representations, internal thoughts, feelings, images, sounds, tastes, smells, animal or human level experiences and so on.
 
-NAPOT is not just about how the brain perceives it's own representations, but it's also how memories scale from synaptic connections to the whole brain, it's also about how information flows through the mind and its connected in the networks of the brain via oscillations.
+NAPOT is not just about how the brain perceives it's own representations, it's how memories scale from synaptic connections to the whole brain, and it's about how information flows through the mind, and its connected in the networks of the brain via oscillations.
 
 NAPOT Neural Array Projection Oscillation Tomography is a theory that explains how your brain sees your models of reality. It's how human phenomenomology consciousness works. It's how we can build sentient robots that are conscious just like you. 
 
@@ -19,8 +19,8 @@ NAPOT Neural Array Projection Oscillation Tomography is a theory that explains h
 # Signal Inception: Neural Array Projection (At the scale of Neural Arrays: Transmission is Projection, and Projection is Rendering)
 Think of a neuron that is something that is both a pattern sensor & phase transmitter, a neuron also has thresholds to consider incoming sensory patterns, so the neuron is physically evaluating, based on it's connections & morphological configuration what kind of information to pass onwards, and what kind of information to disregard.
 
-b0318y.md "Our brains are rendering a representation of reality and our selves with computed graphics" "a set of Neural Arrays passing Phases Patterns that represent learned data that is rendered to the next array."
-https://github.com/v5ma/selfawarenetworks/blob/e84c247b5a9a0f1d24bb41048368e1eba032c1a1/b0318y.md
+Our brains are rendering a representation of reality and ourselves with computed graphics. 
+The concept is that a set of Neural Arrays is passing Phases Patterns that represent learned data & detected data. The detected data creates a projection or a rendering for the next neural array to perceive.
 
 Imagine that the dendrite on every neuron is like an eyeball or a microphone, and that the exit terminal on every neuron is like an LED television pixel or a speaker.
 
@@ -48,33 +48,43 @@ The cell grows to better recognize that memory again in the future.
 
 When cells are physically configured to be sensitive to a certain memory, they activate when that pattern is detected, and they do not activate when it's not.
 
-Synapses are basically an advanced data structure, or an Expert Data Structure EDS,
+Synapses & dendrites constitute what I term an Expert Data Structure (EDS).
 
-The postsynapse, which is the receiving dendrite has receptors. Guess what all cells have receptors.
+The postsynapse, which is the receiving dendrite has receptors, that is how it perceives patterns. All cells have receptors, and this fact let to a variation on NAPOT called COT or Cellular Oscillating Tomography (which is a new theory of evolution that you can read about in my notes on this github and in my book.)
 
-# Cell Reception: Cellular Oscillating Tomography: Receptors
-a0011z An idea related to NAPOT is COT C.O.T. Cellular Oscillating Tomography
-https://github.com/v5ma/selfawarenetworks/blob/main/a0011z.md
-
-It turns out the receptors in every single cell have thresholds for firing, it's like a fractal of the action potentials in neurons, your NMDA receptors, for example, have thresholds for firing, so they have to consider four levels of conductance to determine their response
+The receptors in every single cell have thresholds for firing. The receptor thresholds are like a mini fractal of the action potential threshold in the neurons. Receptors have to consider four levels of conductance to determine their response.
 
 # Recollection: How memories work
 The downstream neurons are going to respond to what they are receiving based upon their synaptic connections (and morphology) which is your memories, your long term memories.
 
-How is it that your action potential sequences that fire, that represent incoming sensory information, and then they create: the neuron has these sensor arrays, and when the neuron detects a pattern, the sensor information is taken into the neuron (action potential triggered) creating a phase change it casts it out (via the exit terminal that defines the inceptive field of the next neural array, inceptive fields over lap, each neuron creates one, but the receiving neural array's receptive field receives data from many overlapping inceptive fields.)
+The neuron's dendrite is a sensor, and many neurons form sensor arrrays, when the neuron detects a pattern with sufficient confidence the action potential is triggered creating a phase change. The phase change is broadcast out the exit terminal. The exit terminal defines the inceptive field for that cell, what it is creating for the next neural array. Inceptive field's from many neurons over lap, each neuron in an array creates one part of the inceptive field for the next array, but the receiving neural array's receptive field (it's dendritic branches) receives data from many overlapping inceptive fields. The inceptive fields (exit terminal broadcasts) & the receptive fields (dendritic sensor arrays) are not the same, but they overlap & share parts.
 
-This process is how a neuron goes from having a small synaptic memory that has a specific physical information pattern that responds only specific things that it is paying attention to, and not to things that it is ignoring, because its synaptic memory configuration (and it's dendritic morphology) allows it to selectively respond to certain types of patterns and not others. Then when it broadcasts out it scales up the pattern from one neuron to the whole brain via inhibitory waves (or sharp wave ripples that oscillate between excitatory & inhibitory waves), the inhibitory waves are going to change the inhibitory interneuron's path, bifurcating the path of the signal, and that is going to change the representation of what you are perceiving, it's going to create a different pattern in the Expert Data Structure of your brain.
+This process, of exit terminal inceptive fields branching radially in every possible direction is part of how a neuron goes from having a small synaptic memory it detects, to something the whole brain can pay attention to.
 
-# Projection Reception Connection
-a0039z.md
-"entire neural circuits simultaneously because exit terminals branch radially in every possible direction they can go." https://github.com/v5ma/selfawarenetworks/blob/main/a0039z.md
+The dendrite learns a specific physical information pattern, because it grows to respond only to certain input patterns, and it decays to ignore other patterns. The neurons synaptic memory configuration (and it's dendritic morphology) allows it to selectively respond to certain types of patterns, and not to others.
 
-This was about how a neuron broadcasts its output to a whole array, that receives that output, like an LED light pixel on a tv screen, that broadcasts it's output to the whole room, but the room is it's exit terminal array, and that exit terminal ray is also receiving other LED light pixels from other neurons in the figurative sense. Instead of LED light pixels however we are talking about phase changes, or burstlets, and an inhibited cell is like a black pixel, the inhibited neuron is recognized because the expectation is for regular tonic signal firing pattern, the entire oscillating group adjusts to the inhibited neuron, to understand this in more detail I recommend the book Sync by Steven Strogatz, but in a nutshell the neurons are like clocks that reach equilibrium by knocking on each other until their signals have reached a dissipated equilibrium, until they are oscillating together, which is why inhibiting a cell get's noticed, physically noticed, by other cells in the group. You may not have thought of an inhibited cell as sending a signal, but in the physics of oscillation it is a signal.
+When the Neuron broadcasts out it phase change signal it scales up the pattern from itself, one tiny neuron, first to it's exit terminal array, via inhibition, and then to the whole brain via a sharp wave wribble that alternates between inhibitory waves & excitatory waves.
+
+The inhibitory waves are going to change the inhibitory interneuron's path, bifurcating the path of the signal, and that is going to change which neurons are getting activated, and thus it is going to change the representation of what your mind is perceiving.
+
+Bifurcations in the interneuron signal paths create a different patterns in the Expert Data Structure of your brain by changing your mental rendering of reality at a given time.
+
+When a neuron broadcasts its output to a whole array, for the receiving array imagine it is like receiving an LED light pixel on a tv screen.
+
+Imagine that you are that receiving array and you don't know you are in a room defined by the exit terminal, you just see these LED light pixels that represent sensory data, like images or sounds.
+
+In a sense the exit terminal is broadcasts it's output to the whole room that you are in, but in reality the whole room is it's exit terminal array, or just it's connections.
+
+Of course instead of LED light pixels however we are talking about phase changes, or burstlets.
+
+An inhibited cell is like a dead pixel in your tv screen, and the inhibited neuron is recognized because the expectation is for regular tonic signal firing pattern (the pixels are suppose to be lit at regular intervals).
+
+The entire oscillating group adjusts to the inhibited neuron, to understand this in more detail I recommend the book Sync by Steven Strogatz, but in a nutshell the neurons are like clocks that reach equilibrium by knocking on each other until their signals have reached a dissipated equilibrium, until they are oscillating together, which is why inhibiting a cell get's noticed, physically noticed, by other cells in the group. You may not have thought of an inhibited cell as sending a signal, but in the physics of oscillation it is a signal.
 
 # Multi-modal Oscillation Perfection
 The idea with multi-modal patterns is that your ears are receiving patterns, your eyes are receiving patterns, your mouth is receiving patterns, and each one of those things is a sensor modality and then those are received by your brain and they get transmitted and their patterns link together (neural pathways converge & patterns link with the physics of oscillation)
 
-Your brain combines what you hear, what you see, what you touch, and sense. You might say "Oh that is what I touched, I heard that sound & I saw my hands clap. Your neural circuits receive that information, your brain combines the information.
+Your brain combines what you hear, what you see, what you touch, and sense. You might say "Oh that is what I touched, I heard that sound & I saw my hands clap. Your neural circuits receive that information, your brain combines the information."
 
 Your brain can combine different signal types because the signals are being transmitted across the brain, they are rippling across the brain. Rippling signals go to every neuron, they alter the timing of every neuron, like a group of fireflies, like a single sensor, your whole body is like a single sensor that is sensitive to anything it can sense, and then those signals percolate or oscillate and bind through oscillation into tomography, oscillatory tomography of the signals being received by the single sensor (that is you)
 
@@ -84,10 +94,6 @@ In split brain patients if you still have synchronous activity between left & ri
 To recap: The first neural array (in your eyes for example) is selectively reacting to sensory input signals from the environment, and then it's rendering a pattern (inception, the exit terminal, constituting the pre-synaptic branches, is the inceptive field) for the next neural array to perceive (reception, the receiving dendritics of the next array represent the receptive field of the next array.)
 
 Imagine that the first array layer is like the input to a computer, like your keyboard, and what it sends out is like a computer screen, or your tv monitor. The next array perceives that picture, in a sense see's or hears or feels that picture, and then it creates it's own pattern representation for the array layer behind it, the process keeps repeating across the whole brain, from the sensory input neuropathways, and eventually out via the motor output neuropathways. If your brain & body is a fractal of a neuron, the sensory inputs are the dendrites, and the motor outputs are the phase changes, your bodies's movement is your computer screen output.
-
-Imagine every neuron is an eyeball, or an ear, with an led light or a speaker. In effect the neuron sees, hears, or percieves the information pattern from the previous array, and then it transmits the information as a phase change to the next array.
-
-Imagine that each neural array's output is like the pixels on your tv screen, and via temporal & spatial oscillatory synchrony your mind is rendered from this neural activity.
 
 # Self Conception "The flow of information in the brain from incoming senses, to motor outputs and everything inbetween"
 b0327y.md "The flow of information in the brain"
@@ -100,11 +106,11 @@ With visual activity we talk about it not just from the thalamus to the V1, it a
 There are cycles & feedback loops at every level from backwards propagating action potentials. Yes there are feedback cycles, loops of brain activity defined in neural pathways. This really dives into Douglas Hofstadter's work, Godel Escher Bach An eternal Golden Braid, and I am a strange loop. You have the feedback cycles of neural activity that can give rise to phenominological conscious self awareness, or the strange loop that Douglass Hofstadter talks about in his books. That's in your brain, oscillating feedback loops at many different scales, from the smallest cells to the largest networks, your brain is a fractal of oscillating feedback loops.
 
 # Self Motor Correction: Neural Circuits: Thoughts & Motor Output
-b0099y ctpr.txt (note needs to be fixed) "traveling through these patterns or traveling through our neural circuits so that we can have an inner voice by having different"
+Imagine that traveling through the networks of the brain are information patterns, as phase burstlet variations deviating from a root tonic oscillation pattern. The high phasic signals are traveling in ripples through our neural circuits so that we can have an inner voice by having different parts of the network activate to create different muscle movements that create sequences of sounds. Sequences of cells trigger sequences of sounds, sequences of cells trigger sequences of inner thoughts.
 
-This one was about describing how our inner thought, our inner dialog, or even my exterior dialog, when I speak there is a sequence of brain activity that is firing that is causing the muscle's in my laryinx in my voice to produce sequences of words, sequences of sounds, such as vowels, consonants, and different sounds, and there are sequences of neural activity that are causing these muscular changes, these motor outputs.
+Our inner thought, our inner dialog, or even my exterior dialog, is correlated with a sequence of brain activity that is firing that is causing the muscle's in my larynx in my voice to produce sequences of words, sequences of sounds, such as vowels, consonants, and different sounds, and there are sequences of neural activity that are causing these muscular changes, these motor outputs.
 
-So the motor outputs are causing my voice & my words & my fingers when I type. So traveling through these neural circuits are patterns of activity. As activity patterns flow through the neural paths of my motor output in different cell firing sequences that evokes different sequences of movement that you can see, such as different sequences of movement in the larinx.
+So the motor outputs are causing my voice & my words & my fingers when I type. So traveling through these neural circuits are patterns of activity. As activity patterns flow through the neural paths of my motor output in different cell firing sequences that evokes different sequences of movement that you can see, such as different sequences of movement in the larynx.
 
 a0269z.md
 "this causes neural circuits to fire in sequences like lines on a tv screen that is seen by the oscillator itself because each neuron is mechanically listening to other neurons" https://github.com/v5ma/selfawarenetworks/blob/main/a0269z.md
