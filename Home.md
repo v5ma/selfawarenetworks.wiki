@@ -4,6 +4,8 @@ You are already at the Home wikipage so clicking on the link below will do nothi
 
 [Home](https://github.com/v5ma/selfawarenetworks/wiki)
 
+[Whitepaper](https://github.com/v5ma/selfawarenetworks/wiki/SelfAwareNetworksWhitepaper)
+
 [[https://raw.githubusercontent.com/v5ma/picturesforbook/86f4c145087058d9213f7e14529b010e7871cfec/logo%20landscape-1%20(1).jpg]]
 
 This page represents the table of contents for the book and will serve as the page for navigating to the book notes (still in-development)
