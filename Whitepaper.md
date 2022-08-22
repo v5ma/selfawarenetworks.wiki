@@ -1,6 +1,6 @@
 [Home](https://github.com/v5ma/selfawarenetworks/wiki)
 
-Self Aware Networks: Whitepaper
+Self Aware Networks: Whitepaper (3rd Draft.)
 
 I read the Whitepaper to you on video (some edits made after the video)
 
