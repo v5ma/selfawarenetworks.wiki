@@ -1,5 +1,6 @@
 # Whitepaper
 Self Aware Networks
+[Home](https://github.com/v5ma/selfawarenetworks/wiki)
 
 The central thesis of my book Self Aware Networks is NAPOT
 
