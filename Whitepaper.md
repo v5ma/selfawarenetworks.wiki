@@ -174,8 +174,7 @@ But the question is, if the brain is making models of reality, with neural corre
 
 The concept introduced with Neural Array Projection Oscillatory Tomography is that each neural array is seeing part of the picture (and each neural array is computationally rendering part of the picture), and through oscillation different parts of the picture are bound together.
 
-[[https://raw.githubusercontent.com/v5ma/picturesforbook/3ed84b2ad4b8c2e7632cd7547e0ae13a9215dd6d/330CE863-0AEF-4749-9C27-BE4D8CECC3F2.png)
-]]
+[[https://raw.githubusercontent.com/v5ma/picturesforbook/3ed84b2ad4b8c2e7632cd7547e0ae13a9215dd6d/330CE863-0AEF-4749-9C27-BE4D8CECC3F2.png)]]
 
 # Self Conception: Oscillations bind it all together, they unify or entify the entity that is you.
 
