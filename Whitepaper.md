@@ -28,7 +28,7 @@ The concept is that a set of Neural Arrays is passing Phases Patterns that repre
 
 Imagine that the dendrite on every neuron is like an eyeball or a microphone, and that the exit terminal on every neuron is like an LED television pixel or a speaker.
 
-[[https://raw.githubusercontent.com/v5ma/picturesforbook/4902c64086e20df8cd8d06e598291aeed9808c34/My%20project-1%20(4).png]]
+[[https://raw.githubusercontent.com/v5ma/picturesforbook/6cd4d9e05f988824ad6e1fe8bf0f91f911313085/2D3D3A71-81A5-4342-A981-D13EFCD2CE41.png]]
 
 Except that instead of an LED or a Speaker what is being transmitted is a phase change, and instead of an eyeball or a microphone what is sensing is a dendrite with receptors.
 
