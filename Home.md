@@ -21,6 +21,7 @@ For links Text goes in the bracket, link goes in the parenthesis. No space betwe
 To embed Image into the page paste a full image link into double brackets [ [ ] ] no spaces
 
 # Intro
+====== Intro ======
 
 Intro.Title Self Aware Networks IO 
 
