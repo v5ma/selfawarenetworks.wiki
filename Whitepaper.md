@@ -1,6 +1,6 @@
-[Home](https://github.com/v5ma/selfawarenetworks/wiki)
+Whitepaper: Self Aware Networks Theory of Mind (3rd Draft.)
 
-Self Aware Networks: Whitepaper (3rd Draft.)
+[Home](https://github.com/v5ma/selfawarenetworks/wiki)
 
 [Whitepaper Youtube Video Link](https://youtu.be/gZ0nOwJh_80)
 
