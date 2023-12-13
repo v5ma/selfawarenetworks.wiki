@@ -34,7 +34,7 @@ Understand also that neurons in the neural array defined by the exit terminal of
 
 Obviously there are no LED lights in the brain, you must substitute the visual of an LED light which is designed to help explain NAPOT with what is really being transmitted between neurons which is a phase change, in the oscillation of that neuron's cyclic activity, that the whole oscillating group of cells is sensing together.
 
-# Signal Reception: How synaptic connections, receptor configurations, dendritic and cell morphology account for memory
+# Signal Reception: How synaptic connections, receptor configurations, dendrite and cell morphology account for memory
 When I was going through NAPOT I realized that when Synaptic connections change that is your LTP growing, when your synaptic connections grow you are establishing memories in the physical change of the cell because that changes what the cell is going to respond to, that changes what the cell is sensitive to, that changes what activates the cell, and therefore the physical structure of the cell, as represented by synaptic connections (but not only by synaptic connections) is a memory. In the brain & body, at the root of it a long term memory is a physical structure change, that changes what signals some part of the biology responds to over time.
 
 [[https://raw.githubusercontent.com/v5ma/picturesforbook/ef83d2f65163a50805d7a953071b6e7461e3e0e9/My%20project-1%20(9).png]]
@@ -162,7 +162,7 @@ Jack Gallant is a well known Neuroscientist based in Berkeley, he created this l
 
 The machine was just matching images from each frame of the movie to what your blood flow pattern was at the corresponding moment in time. So the machine was not decoding human emotions or intentions, it was just learning image patterns.
 
-The point is that it is broadly accepted that the brain is making representations of reality inside the brain. Like we have neural correlates that neuroimagers map and try to decode. So what we perceive we are constructing it in our brain.
+The point is that it is broadly accepted that the brain is making representations of reality inside the brain. Like we have neural correlates that neuroimager’s map and try to decode. So what we perceive we are constructing it in our brain.
 
 But where inside the brain is the observer? Where is the inner eye that is observing? They ask "Where is the locus of consciousness in the brain, where is it all coming together?"
 
@@ -182,7 +182,7 @@ The concept introduced with Neural Array Projection Oscillatory Tomography is th
 
 The tonic brainwave oscillation represents a synchronized attractor for the oscillation of your unconscious active canvas of phenomenological conscious awareness. Your brainwave pattern helps unify your cells into a ready state, a state of criticality, tuned to expect the expected & the unexpected, a process referred to by some as memory-prediction, by others as predictive coding, like those concepts but oscillating & binding your temporal & spatially distributed models of reality through oscillation. 
 
-Your tonic brain waves are dissipating the phasic burslets that are tempo-spatially distributed memory-predictions that are driving your experiences, your reality, your choices, and you. The brainwave activity pattern is a key part of the memory oscillation binding together the reality of you.
+Your tonic brain waves are dissipating the phasic burstlets that are tempo-spatially distributed memory-predictions that are driving your experiences, your reality, your choices, and you. The brainwave activity pattern is a key part of the memory oscillation binding together the reality of you.
 
 So when one neuron spikes faster, with a phasic or high phasic spike, it causes many of the neurons in it's exit terminal to become inhibited, creating a synchronized inhibitory pattern whose timing is set by the decay rate of the action potential which is set by the quantity of potassium in the neuron at the time the threshold for the action potential was triggered.
 
@@ -211,7 +211,7 @@ Oscillation Tomography is the collective entification of phase patterns transmit
 b0153y "Neural Oscillatory Tomography (not Holography)"
 https://github.com/v5ma/selfawarenetworks/blob/main/b0153y.md
 
-I want people to think about Holography, like Holographic images, but it's not Holography, it's Tomography. So when I say Tomography I want you to imagine a Hologram (just via a different process) but it's a tomogram. Your mind is making Tomograms by producing phase changes. It's also perceiving its own Tomograms with it's receptors & dendrites.
+I want people to think about Holography, like Holographic images, but it's not Holography, it's Tomography. So when I say Tomography I want you to imagine a Hologram (just via a different process) but it's a tomogram. Your mind is making Tomograms by producing phase changes. It's also perceiving its own Tomograms with its receptors & dendrites.
 
 # Artificial Conscious Perception: The Oscillator is a unit of Sentient Observer
 This part essentially covers the concept that the oscillator is the perceiver, the oscillating group of cells as a collective is an observer.
@@ -299,7 +299,7 @@ https://github.com/v5ma/selfawarenetworks/blob/main/c0001x
 b0075y Self Aware Networks: The Scope of the Book.
 https://github.com/v5ma/selfawarenetworks/blob/main/b0075y.md
 
-b0038y (untitled) "the non-linear sequency of action potentials events in neural array-projection tomography could be considered as intervals in a Taylor series of polynomials"
+b0038y (untitled) "the non-linear sequence of action potentials events in neural array-projection tomography could be considered as intervals in a Taylor series of polynomials"
 https://github.com/v5ma/selfawarenetworks/blob/main/b0038y.md
 
 a0049z untitled & missing phrase "pattern collecting sensor arrays that pass information patterns virtually along specific paths in a conscious entity"
@@ -350,7 +350,7 @@ https://github.com/v5ma/selfawarenetworks/blob/42188a5fce0f502ce4497bbea782f9b55
 a0011z An idea related to NAPOT is COT C.O.T. Cellular Oscillating Tomography
 https://github.com/v5ma/selfawarenetworks/blob/main/a0011z.md
 
-a0607z "A high frequency Action Potential will knock the higher frequency brainwaves hardest & fastest, so beta waves preceed alphawaves in memory prediction with Neural Oscillatory Tomography."
+a0607z "A high frequency Action Potential will knock the higher frequency brainwaves hardest & fastest, so beta waves proceed alpha waves in memory prediction with Neural Oscillatory Tomography."
 https://github.com/v5ma/selfawarenetworks/blob/main/a0607z.md
 
 a0001z "The mind itself is like a rendering, even the non-visual parts, in that a rendering is a frame in a movie"
@@ -359,7 +359,7 @@ https://github.com/v5ma/selfawarenetworks/blob/main/a0001z.md
 b0153y "Neural Oscillatory Tomography (not Holography)"
 https://github.com/v5ma/selfawarenetworks/blob/main/b0153y.md
 
-b0318y.md "Our brains are rendering a representation of reality and our selves with computed graphics" "a set of Neural Arrays passing Phases Patterns that represent learned data that is rendered to the next array."
+b0318y.md "Our brains are rendering a representation of reality and ourselves with computed graphics" "a set of Neural Arrays passing Phases Patterns that represent learned data that is rendered to the next array."
 https://github.com/v5ma/selfawarenetworks/blob/e84c247b5a9a0f1d24bb41048368e1eba032c1a1/b0318y.md
 
 
@@ -368,7 +368,7 @@ https://github.com/v5ma/selfawarenetworks/blob/main/b0327y.md
 
 b0323y "Our brains render 3D objects from incoming senses and so the line is is rendering a 3D environment" https://github.com/v5ma/selfawarenetworks/blob/main/b0323y.md
 
-a0258z "excitatory neuropathways from incoming senses), each phase interval represents a vector" https://github.com/v5ma/selfawarenetworks/blob/main/a0258z.md
+a0258z "excitatory neural pathways from incoming senses), each phase interval represents a vector" https://github.com/v5ma/selfawarenetworks/blob/main/a0258z.md
 
 a0417z "The key thought about where the observer is inside the mind, where is the person inside who is watching the brain's representations, is to think of the flow of information in the brain as a series of arrays" https://github.com/v5ma/selfawarenetworks/blob/main/a0417z.md
 
@@ -376,7 +376,7 @@ a0645z "The flow of information in the brain " https://github.com/v5ma/selfaware
 
 a0329z "The flow of information in neural circuits is primarily regulated by modulation of synaptic efficacy" https://github.com/v5ma/selfawarenetworks/blob/main/a0329z.md
 
-b0189y "apparently we're transmitting of virtual portraits meaning information about both sensory data and and motor data all over the brain like throughout the neural networks at high level from from." https://github.com/v5ma/selfawarenetworks/blob/main/b0189y.md
+b0189y "Apparently we're transmitting virtual portraits meaning information about both sensory data and and motor data all over the brain like throughout the neural networks at high level from from." https://github.com/v5ma/selfawarenetworks/blob/main/b0189y.md
 
 a0335z "I began to realize that there are cycles (feedback cycles) in the neo mind at every level from backwards propagating axon potentials to dendritic arbors, to neural circuits"
 https://github.com/v5ma/selfawarenetworks/blob/main/a0335z.md
@@ -394,7 +394,7 @@ a0238z "Synaptic Unreliability article & The Flow of Information in the Brain ma
 
 b0272y "Potassium modifies the action potential applicant ~~amplitude~~ magnitude or action potential duration APD which determines the strength of this synaptic signal." https://github.com/v5ma/selfawarenetworks/blob/main/b0272y.md
 
-a0598z "imagine as a thought experiment that each array is a complete deep neural network, that accepts data and displays it to the next deep neural network, like a grid network or graph neural network, its designed so that video frames pass through the entire mind"
+a0598z "imagine as a thought experiment that each array is a complete deep neural network, that accepts data and displays it to the next deep neural network, like a grid network or graph neural network, it's designed so that video frames pass through the entire mind"
 https://github.com/v5ma/selfawarenetworks/blob/main/a0598z.md
 
 a0215z "similar to what AI people call "deep learning". So your neural circuits connect together tempo-spatial patterns and make predictions about future inputs" https://github.com/v5ma/selfawarenetworks/blob/main/a0215z.md
@@ -414,13 +414,13 @@ https://github.com/v5ma/selfawarenetworks/blob/main/b0085y.md
 
 Self Aware Neural Networks are very different from Graph Neural Network that render screens to themselves, because the rendered representations are separate but also interlinked, imagine an after effects or adobe premiere timeline, but in 3D, or with multiple layers that can link together in higher dimensions, sort of like the turtle in the movie that is in the first part of the layer 1 timeline can connect with the rabbit in the last part of the layer 6 timeline. Sensory inputs can generate new layers in this 3D movie, or they can feed existing layers, and the existing layers are maintained in active brainwave activity oscillations (such as alpha and or theta waves for example) and new input, (the turtles new behavior which might be a response to a sequence that your mind links to your own motor output activity)
 
-The new input might a change in the turles behavior, and that might be a response to a sequence that came from your motor output activity. Imagine you do something with your hands, the turtle responded, your brain noticed, that your hand movement caused the turtle to do something. 
+The new input might be a change in the turtle's behavior, and that might be a response to a sequence that came from your motor output activity. Imagine you do something with your hands, the turtle responds, your brain notices that your hand movement caused the turtle to do something. 
 
 a0511z.md "we have multiple neural circuits running concurrently and possibly in patterns that are separate from one another." https://github.com/v5ma/selfawarenetworks/blob/main/a0511z.md
 
 # "Self Aware Networks"
 
-b0080y "I'm arguing that our brains are making a computer program but it's a pure, a computer program that is about the and neural tomography and neurofunctional, tomography of sensory, input data and muscles and muscle data. " https://github.com/v5ma/selfawarenetworks/blob/main/b0080y.md
+b0080y "I'm arguing that our brains are making a computer program but it's a pure computer program that is about neural tomography and neurofunctional, tomography of sensory, input data and muscles and muscle data. " https://github.com/v5ma/selfawarenetworks/blob/main/b0080y.md
 
 a0127z.md "Phase & Tonic relationship"
 https://github.com/v5ma/selfawarenetworks/blob/main/a0127z.md
@@ -432,7 +432,7 @@ https://github.com/v5ma/selfawarenetworks/blob/main/a0137z.md
 
 # Notes on scale, inhibition, magnify, magnification, fractals that are related to how synaptic memories scale to the whole brain
 
-a0142z "LTD or large scale inhibition patterns to neural circuits in promixity to a neuron's phasic spiking event."
+a0142z "LTD or large scale inhibition patterns to neural circuits in proximity to a neuron's phasic spiking event."
 https://github.com/v5ma/selfawarenetworks/blob/main/a0142z.md
 
 # Neural Circuits
@@ -441,6 +441,9 @@ b0099y ctpr.txt (note needs to be fixed) "traveling through these patterns or tr
 a0136z "fix the representations collected by other neural circuits but also add to them, like the display I described the oscillator as being had many layers, like photoshop layers, but these are layers of interlinked renderings," https://github.com/v5ma/selfawarenetworks/blob/main/a0136z.md
 
 a0468z.md "I think neurons detect coincidence patterns, and make directional inferences to build spatial and temporal representations within neural circuits" https://github.com/v5ma/selfawarenetworks/blob/main/a0468z.md
+
+# Imagine every neuron is an eyeball, or an ear, with a led light or a speaker. In effect the neuron sees, hears, or perceives the information pattern from the previous array, and then it transmits the information as a phase change to the next array.
+Imagine that each neural array's output is like the pixels on your tv screen, and via temporal & spatial oscillatory synchrony your mind is rendered from this neural activity.
 
 a0269z.md
 "this causes neural circuits to fire in sequences like lines on a tv screen that is seen by the oscillator itself because each neuron is mechanically listening to other neurons" https://github.com/v5ma/selfawarenetworks/blob/main/a0269z.md
@@ -457,12 +460,42 @@ a0039z.md
 
 a0132z "The neural circuits, layers, and cortical columns transmit their learned patterns to every part of the brain which builds multimodal models of incoming patterns" https://github.com/v5ma/selfawarenetworks/blob/main/a0132z.md
 
-b0114y "Go through these, the neural circuits in a cortical column would go through like sequences of of oscillatory firing. So like it's like a multi-stage, temporal spatial firing event" https://github.com/v5ma/selfawarenetworks/blob/main/b0114y.md
+b0114y "Go through these, the neural circuits in a cortical column would go through like sequences of oscillatory firing. So like it's like a multi-stage, temporal spatial firing event" https://github.com/v5ma/selfawarenetworks/blob/main/b0114y.md
 
-b0047z "Temporal spatial phase patterns percolating through neural circuits that our matching and the left and right hemisphere even after the corpus callosum is cut." https://github.com/v5ma/selfawarenetworks/blob/main/b0047y.md
+b0047z "Temporal spatial phase patterns percolating through neural circuits match the left and right hemisphere even after the corpus callosum is cut." https://github.com/v5ma/selfawarenetworks/blob/main/b0047y.md
 
 b0313y " that means your thoughts are in neural circuits and local micro columns a little clusters" https://github.com/v5ma/selfawarenetworks/blob/main/b0313y.md
 
+Notes on the Whitepaper video
+
+Imagine that the brain is like a horn or a lens where signals converge to points, but also they magnify out from any point.
+(There is a paper that argues differently: )
+
+The quantity of potassium "for" when the threshold of the ap was triggered? check grammar
+
+I went over the beginning how the whole array is not just receiving information from one neuron,
+
+The exit terminal array from one neuron is also receiving the led light from a whole bunch of other neurons at the same time
+
+So the exit terminal array is going to see that LED light from a whole bunch of different neurons simultaneously (imagine a tv screen or a grid of phase changes).
+
+A lot of neurons are contributing light to that exit terminal array, not just one.
+
+So this means that whole group is learning the same patterns.
+
+So the whole oscillating group is capable of responding to the same pattern, and some of them are more sensitive to that pattern than others. They can each specialize in minor variations of that pattern, based on how they differentiate, so they are like asymmetric duplicates, similar, but representing the learned pattern in a slightly different way
+
+So if one of them can't respond at a certain point in time because it is inhibited by another cell, or is otherwise not ready to fire, another cell can take it's place and recognize the pattern, with a different asymmetric representation of that pattern.
+
+I'm not sure if Asymmetric is the right word, it's a different version of that pattern, it's a useful word, its like a mirror of that pattern, but its like a different different different mirror of that pattern.
+
+So any part of that group of cells can receive that signal and the rest of the group can react to it, infact they do physically react to any pattern they receive as a collective, just like the fireflies in the book by steven strogatz
+
+We are talking about phase changes at any scale in the brain, phase changes at any scale in the brain constitute information, in the context of information theory if you have a tonic or a very common signal that has low information value, and a rare signal has high information value. So the tonic brainwave activity has low information value and phasic bursts, the burstlets, and the big phase changes at any scale whether we are talking about big dipoles or little neurons or medial cell clustors or cortical columns, any phase change transmitted from any of the brain structures at any scale is information that is received by another structure, small structures can transmit information to big structures, big structures can transmit information to small structures. So large oscillating structures can drive changes at the small scale and visa versa. You can have top down and bottom up change, because patterns have scale invariant causation in the brain, so patterns of any scale can cause effects and changes to patterns of any scale, and that works in part because of the criticality of the ready state, the receptiveness of the tonic oscillation, but also the selective receptiveness to certain patterns that your brains morphology and synaptic connections grow to and adapt to recognize or decay to ignore
+
+The tonic oscillation has a high magnitude synchrony, and a low frequency. It has oscillatory bidirectional interactions with low magnitude high frequency spikes, or lower magnitude higher frequency oscillating groups, and everything effects everything else eventually because of the physics of oscillation, but temporarily some neurons & oscillating cell groups can selectively recognize or ignore certain patterns. 
+
+So the tonic is the slow low information and the phasic bursts are the high information rare content.
 
 
 
